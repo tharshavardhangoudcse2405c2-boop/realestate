@@ -1,0 +1,6 @@
+{
+  "name": "Indian Real Estate Empire",
+  "description": "Dream Small. Build Big. Own India. An HD 3D realistic open-world Indian real estate business, construction, and city simulation game starting in Hyderabad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
